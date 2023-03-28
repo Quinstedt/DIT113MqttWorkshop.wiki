@@ -1,5 +1,5 @@
+### Mosquitto port already in use
 
-## Mosquitto port already in use
 1. Open the terminal as administrator
 2. run: 
 ```
